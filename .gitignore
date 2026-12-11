@@ -1,0 +1,12 @@
+models/
+*.gguf
+*.safetensors
+*.bin
+*.ckpt
+outputs/
+*.mp4
+*.avi
+*.mov
+stable-diffusion.cpp/
+.DS_Store
+*.log
