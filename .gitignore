@@ -10,3 +10,11 @@ outputs/
 stable-diffusion.cpp/
 .DS_Store
 *.log
+# Model weights (GGUF & Safetensors)
+models/*.gguf
+models/*.safetensors
+
+# Hasil render video
+outputs/
+*.avi
+*.mp4
