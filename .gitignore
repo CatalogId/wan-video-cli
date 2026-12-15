@@ -17,4 +17,5 @@ models/*.safetensors
 # Hasil render video
 outputs/
 *.avi
-*.mp4
+*.mp4models/
+outputs/
